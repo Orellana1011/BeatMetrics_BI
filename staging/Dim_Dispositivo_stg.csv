@@ -1,0 +1,7 @@
+Id_Dispositivo,Tipo_Dispositivo,Sistema_Operativo,Tipo_Plan
+1,Smartphone,Android,Gratis
+2,Smartphone,Android,Premium
+3,Smartphone,iOS,Premium
+4,Desktop,Windows,Gratis
+5,Desktop,Windows,Premium
+6,Tablet,iPadOS,Familiar
